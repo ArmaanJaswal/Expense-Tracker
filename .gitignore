@@ -1,0 +1,8 @@
+node_modules
+Backend/node_modules
+Backend/.env
+
+
+frontend/node_modules
+frontend/dist
+frontend/.env
